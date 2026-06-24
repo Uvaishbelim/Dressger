@@ -1,0 +1,82 @@
+@import './styles/variables.css';
+
+/* Custom typography import */
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap');
+
+html {
+  scroll-behavior: smooth;
+  background-color: var(--color-bg);
+}
+
+/* Ant Design Global Customizations to fit Zara/H&M theme */
+.ant-btn {
+  border-radius: var(--radius-sm) !important;
+  text-transform: uppercase;
+  font-weight: 500;
+  letter-spacing: 1px;
+  font-size: 0.8rem !important;
+}
+
+.ant-btn-primary {
+  background-color: var(--color-primary) !important;
+  border-color: var(--color-primary) !important;
+}
+
+.ant-btn-primary:hover {
+  background-color: var(--color-primary-hover) !important;
+  border-color: var(--color-primary-hover) !important;
+}
+
+.ant-input {
+  border-radius: var(--radius-sm) !important;
+}
+
+.ant-select-selector {
+  border-radius: var(--radius-sm) !important;
+}
+
+/* Page transitions wrapper */
+.page-container {
+  min-height: calc(100vh - var(--navbar-height));
+  display: flex;
+  flex-direction: column;
+  padding-top: var(--navbar-height);
+}
+
+/* Custom premium card design */
+.premium-card {
+  position: relative;
+  overflow: hidden;
+  background-color: var(--color-bg);
+  transition: all var(--transition-smooth);
+}
+
+.premium-card .img-container {
+  position: relative;
+  overflow: hidden;
+  aspect-ratio: 3/4;
+}
+
+.premium-card .img-container img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform var(--transition-smooth);
+}
+
+.premium-card:hover .img-container img {
+  transform: scale(1.04);
+}
+
+/* Utilities */
+.container-custom {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 0 var(--spacing-lg);
+}
+
+@media (max-width: 768px) {
+  .container-custom {
+    padding: 0 var(--spacing-md);
+  }
+}

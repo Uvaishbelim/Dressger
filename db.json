@@ -1,0 +1,532 @@
+{
+  "products": [
+    {
+      "id": "1",
+      "title": "Minimalist Linen Trench Coat",
+      "price": 189,
+      "discountPrice": 149,
+      "category": "Outerwear",
+      "brand": "Massimo Dutti",
+      "rating": 4.8,
+      "sizes": ["S", "M", "L", "XL"],
+      "colors": ["Sand", "Olive", "Charcoal"],
+      "description": "Crafted from high-quality European flax linen, this trench coat offers a relaxed silhouette, double-breasted button closure, and a matching tie belt. Perfect for layering during transitional seasons.",
+      "images": [
+        "https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=600&auto=format&fit=crop&q=80",
+        "https://images.unsplash.com/photo-1544441893-675973e31985?w=600&auto=format&fit=crop&q=80"
+      ],
+      "stock": 18
+    },
+    {
+      "id": "2",
+      "title": "Satin Slip Midi Dress",
+      "price": 89,
+      "discountPrice": 69,
+      "category": "Dresses",
+      "brand": "Zara",
+      "rating": 4.6,
+      "sizes": ["XS", "S", "M", "L"],
+      "colors": ["Emerald", "Champagne", "Noir"],
+      "description": "An elegant satin slip dress featuring a cowl neckline, adjustable spaghetti straps, and a subtle side slit. Drapes beautifully for evenings out or dressed down with a knit sweater.",
+      "images": [
+        "https://images.unsplash.com/photo-1496747611176-843222e1e57c?w=600&auto=format&fit=crop&q=80",
+        "https://images.unsplash.com/photo-1595777457583-95e059d581b8?w=600&auto=format&fit=crop&q=80"
+      ],
+      "stock": 25
+    },
+    {
+      "id": "3",
+      "title": "Oversized Wool Blend Cardigan",
+      "price": 120,
+      "discountPrice": null,
+      "category": "Knitwear",
+      "brand": "H&M",
+      "rating": 4.5,
+      "sizes": ["S", "M", "L"],
+      "colors": ["Cream", "Oatmeal", "Grey Melange"],
+      "description": "Cozy oversized cardigan knitted from a soft wool and alpaca blend. Features drop shoulders, ribbed cuffs, and chunky tortoiseshell buttons down the front.",
+      "images": [
+        "https://images.unsplash.com/photo-1620799140408-edc6dcb6d633?w=600&auto=format&fit=crop&q=80",
+        "https://images.unsplash.com/photo-1614975058789-41316d0e2e9c?w=600&auto=format&fit=crop&q=80"
+      ],
+      "stock": 15
+    },
+    {
+      "id": "4",
+      "title": "Classic Biker Leather Jacket",
+      "price": 299,
+      "discountPrice": 249,
+      "category": "Outerwear",
+      "brand": "Mango",
+      "rating": 4.9,
+      "sizes": ["S", "M", "L", "XL"],
+      "colors": ["Black", "Oxblood"],
+      "description": "Premium sheepskin leather jacket with asymmetric zip closure, silver-tone hardware, and multiple zippered pockets. A timeless piece that gets better with age.",
+      "images": [
+        "https://images.unsplash.com/photo-1551028719-00167b16eac5?w=600&auto=format&fit=crop&q=80",
+        "https://images.unsplash.com/photo-1521223890158-f9f7c3d5ded5?w=600&auto=format&fit=crop&q=80"
+      ],
+      "stock": 8
+    },
+    {
+      "id": "5",
+      "title": "Leather Chelsea Boots",
+      "price": 149,
+      "discountPrice": null,
+      "category": "Footwear",
+      "brand": "Massimo Dutti",
+      "rating": 4.7,
+      "sizes": ["37", "38", "39", "40", "41"],
+      "colors": ["Black", "Tan"],
+      "description": "Polished leather Chelsea boots featuring elasticated side panels, pull tabs, and a durable rubber commando sole. Sleek styling meets comfort.",
+      "images": [
+        "https://images.unsplash.com/photo-1638247025967-b4e38f787b76?w=600&auto=format&fit=crop&q=80",
+        "https://images.unsplash.com/photo-1608256246200-53e635b5b65f?w=600&auto=format&fit=crop&q=80"
+      ],
+      "stock": 12
+    },
+    {
+      "id": "6",
+      "title": "Structured Suede Tote Bag",
+      "price": 110,
+      "discountPrice": 89,
+      "category": "Bags",
+      "brand": "Zara",
+      "rating": 4.4,
+      "sizes": ["One Size"],
+      "colors": ["Chocolate", "Camel"],
+      "description": "Spacious tote bag in genuine suede leather with smooth leather contrast handles. Features a magnetic clasp, canvas lining, and zippered interior pocket.",
+      "images": [
+        "https://images.unsplash.com/photo-1584917865442-de89df76afd3?w=600&auto=format&fit=crop&q=80",
+        "https://images.unsplash.com/photo-1590874103328-eac38a683ce7?w=600&auto=format&fit=crop&q=80"
+      ],
+      "stock": 20
+    },
+    {
+      "id": "7",
+      "title": "Linen Blend Blazer",
+      "price": 99,
+      "discountPrice": null,
+      "category": "Outerwear",
+      "brand": "Pull&Bear",
+      "rating": 4.3,
+      "sizes": ["XS", "S", "M", "L"],
+      "colors": ["Beige", "White"],
+      "description": "Single-breasted blazer in light linen-viscose blend. Designed with notch lapels, flap front pockets, and single-button fastening. Light shoulder padding adds structure.",
+      "images": [
+        "https://images.unsplash.com/photo-1603252109303-2751441dd157?w=600&auto=format&fit=crop&q=80",
+        "https://images.unsplash.com/photo-1591348278863-a8fb3887e2ac?w=600&auto=format&fit=crop&q=80"
+      ],
+      "stock": 16
+    },
+    {
+      "id": "8",
+      "title": "High-Waisted Wide Leg Jeans",
+      "price": 59,
+      "discountPrice": 45,
+      "category": "Trousers",
+      "brand": "H&M",
+      "rating": 4.5,
+      "sizes": ["26", "28", "30", "32"],
+      "colors": ["Light Denim", "Medium Wash", "Vintage Black"],
+      "description": "Five-pocket jeans in sturdy cotton denim. Fitted high waist and relaxed, extra-wide legs. Made using sustainable washing techniques.",
+      "images": [
+        "https://images.unsplash.com/photo-1541099649105-f69ad21f3246?w=600&auto=format&fit=crop&q=80",
+        "https://images.unsplash.com/photo-1582533561751-ef6f6ab93a2e?w=600&auto=format&fit=crop&q=80"
+      ],
+      "stock": 30
+    },
+    {
+      "id": "9",
+      "title": "Ribbed Knit Wrap Dress",
+      "price": 95,
+      "discountPrice": 79,
+      "category": "Dresses",
+      "brand": "Mango",
+      "rating": 4.7,
+      "sizes": ["S", "M", "L"],
+      "colors": ["Burgundy", "Forest Green", "Black"],
+      "description": "Soft ribbed-knit midi dress with a wrapover front and tie belt at the waist. Features long sleeves and a elegant V-neckline.",
+      "images": [
+        "https://images.unsplash.com/photo-1572804013309-59a88b7e92f1?w=600&auto=format&fit=crop&q=80",
+        "https://images.unsplash.com/photo-1609357605129-26f69add5d6e?w=600&auto=format&fit=crop&q=80"
+      ],
+      "stock": 14
+    },
+    {
+      "id": "10",
+      "title": "Leather Chunky Loafers",
+      "price": 119,
+      "discountPrice": null,
+      "category": "Footwear",
+      "brand": "Bershka",
+      "rating": 4.2,
+      "sizes": ["36", "37", "38", "39", "40"],
+      "colors": ["Glossy Black", "Oxblood"],
+      "description": "Trendy loafers in shiny patent faux leather with thick lugged platforms. Features mock strap and visible topstitching.",
+      "images": [
+        "https://images.unsplash.com/photo-1533867617858-e7b97e060509?w=600&auto=format&fit=crop&q=80",
+        "https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?w=600&auto=format&fit=crop&q=80"
+      ],
+      "stock": 22
+    },
+    {
+      "id": "11",
+      "title": "Retro Cat-Eye Sunglasses",
+      "price": 35,
+      "discountPrice": 25,
+      "category": "Accessories",
+      "brand": "Pull&Bear",
+      "rating": 4.4,
+      "sizes": ["One Size"],
+      "colors": ["Tortoise", "Glossy Black", "Cream"],
+      "description": "Acetate frame sunglasses in a vintage cat-eye design. UV400 protective lenses to keep your eyes safe while looking stylish.",
+      "images": [
+        "https://images.unsplash.com/photo-1511499767150-a48a237f0083?w=600&auto=format&fit=crop&q=80",
+        "https://images.unsplash.com/photo-1572635196237-14b3f281503f?w=600&auto=format&fit=crop&q=80"
+      ],
+      "stock": 40
+    },
+    {
+      "id": "12",
+      "title": "Mini Leather Crossbody Bag",
+      "price": 79,
+      "discountPrice": null,
+      "category": "Bags",
+      "brand": "Mango",
+      "rating": 4.5,
+      "sizes": ["One Size"],
+      "colors": ["Mustard", "Sage Green", "Black"],
+      "description": "Structured mini crossbody bag in textured split leather. Flap with magnetic button closure, inner card pockets, and chain detailing on the strap.",
+      "images": [
+        "https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?w=600&auto=format&fit=crop&q=80",
+        "https://images.unsplash.com/photo-1548036328-c9fa89d128fa?w=600&auto=format&fit=crop&q=80"
+      ],
+      "stock": 15
+    },
+    {
+      "id": "13",
+      "title": "Chunky Platform Sneakers",
+      "price": 89,
+      "discountPrice": 69,
+      "category": "Footwear",
+      "brand": "Bershka",
+      "rating": 4.3,
+      "sizes": ["37", "38", "39", "40"],
+      "colors": ["Triple White", "Beige Mix"],
+      "description": "Chunky white sneakers featuring mesh panels, faux suede overlays, and an elevated sculpted platform midsole for a sporty streetwear look.",
+      "images": [
+        "https://images.unsplash.com/photo-1549298916-b41d501d3772?w=600&auto=format&fit=crop&q=80",
+        "https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?w=600&auto=format&fit=crop&q=80"
+      ],
+      "stock": 25
+    },
+    {
+      "id": "14",
+      "title": "Tailored Pleated Trousers",
+      "price": 79,
+      "discountPrice": 59,
+      "category": "Trousers",
+      "brand": "Massimo Dutti",
+      "rating": 4.8,
+      "sizes": ["34", "36", "38", "40", "42"],
+      "colors": ["Beige", "Black", "Navy"],
+      "description": "High-waist trousers featuring a hook-and-eye zip fly, elegant front pleats, side slit pockets, and straight legs. Essential for modern capsule wardrobes.",
+      "images": [
+        "https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?w=600&auto=format&fit=crop&q=80",
+        "https://images.unsplash.com/photo-1509631179647-0177331693ae?w=600&auto=format&fit=crop&q=80"
+      ],
+      "stock": 19
+    },
+    {
+      "id": "15",
+      "title": "Floral Print Smocked Dress",
+      "price": 69,
+      "discountPrice": null,
+      "category": "Dresses",
+      "brand": "Zara",
+      "rating": 4.5,
+      "sizes": ["S", "M", "L"],
+      "colors": ["Vintage Floral"],
+      "description": "Flowing short dress featuring a smocked bodice, sweetheart neckline, and voluminous puff sleeves. Finished with a ruffled hemline.",
+      "images": [
+        "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=600&auto=format&fit=crop&q=80",
+        "https://images.unsplash.com/photo-1572804013309-59a88b7e92f1?w=600&auto=format&fit=crop&q=80"
+      ],
+      "stock": 10
+    },
+    {
+      "id": "16",
+      "title": "Cropped Bouclé Jacket",
+      "price": 110,
+      "discountPrice": 85,
+      "category": "Outerwear",
+      "brand": "Zara",
+      "rating": 4.6,
+      "sizes": ["XS", "S", "M", "L"],
+      "colors": ["Cream", "Black/White"],
+      "description": "Elegant textured bouclé jacket with a collarless round neck, gold crest buttons, and faux pocket flaps. Adds instant French-girl chic to jeans.",
+      "images": [
+        "https://images.unsplash.com/photo-1539571696357-5a69c17a67c6?w=600&auto=format&fit=crop&q=80",
+        "https://images.unsplash.com/photo-1544441893-675973e31985?w=600&auto=format&fit=crop&q=80"
+      ],
+      "stock": 12
+    },
+    {
+      "id": "17",
+      "title": "Pure Cashmere Knit Crewneck",
+      "price": 159,
+      "discountPrice": 129,
+      "category": "Knitwear",
+      "brand": "Massimo Dutti",
+      "rating": 4.9,
+      "sizes": ["S", "M", "L", "XL"],
+      "colors": ["Taupe", "Camel", "Soft Pink"],
+      "description": "Luxuriously soft crewneck sweater knit from 100% fine Inner Mongolian cashmere. Features classic ribbed trim and a relaxed, cozy drape.",
+      "images": [
+        "https://images.unsplash.com/photo-1620799140408-edc6dcb6d633?w=600&auto=format&fit=crop&q=80",
+        "https://images.unsplash.com/photo-1614975058789-41316d0e2e9c?w=600&auto=format&fit=crop&q=80"
+      ],
+      "stock": 8
+    },
+    {
+      "id": "18",
+      "title": "Buckled Strappy Sandals",
+      "price": 79,
+      "discountPrice": 49,
+      "category": "Footwear",
+      "brand": "H&M",
+      "rating": 4.1,
+      "sizes": ["36", "37", "38", "39"],
+      "colors": ["Tan Leather", "Black"],
+      "description": "Faux-leather sandals with multiple narrow straps, square toes, and dual adjustable ankle buckles. Block heel provides stable walking support.",
+      "images": [
+        "https://images.unsplash.com/photo-1543163521-1bf539c55dd2?w=600&auto=format&fit=crop&q=80",
+        "https://images.unsplash.com/photo-1603252109303-2751441dd157?w=600&auto=format&fit=crop&q=80"
+      ],
+      "stock": 20
+    },
+    {
+      "id": "19",
+      "title": "Vintage-Style Denim Jacket",
+      "price": 79,
+      "discountPrice": null,
+      "category": "Outerwear",
+      "brand": "Pull&Bear",
+      "rating": 4.4,
+      "sizes": ["S", "M", "L", "XL"],
+      "colors": ["Acid Wash", "Stone Blue"],
+      "description": "Rigid denim jacket in a light wash with fading, silver chest buttons, side pockets, and buttoned cuffs. A staple for everyday layering.",
+      "images": [
+        "https://images.unsplash.com/photo-1576995853123-5a10305d93c0?w=600&auto=format&fit=crop&q=80",
+        "https://images.unsplash.com/photo-1516257984-b1b4d707412e?w=600&auto=format&fit=crop&q=80"
+      ],
+      "stock": 17
+    },
+    {
+      "id": "20",
+      "title": "Minimalist Leather Belt",
+      "price": 45,
+      "discountPrice": 35,
+      "category": "Accessories",
+      "brand": "Mango",
+      "rating": 4.6,
+      "sizes": ["75", "85", "95"],
+      "colors": ["Black/Gold", "Brown/Gold"],
+      "description": "Top-grain cowhide leather belt featuring a sleek brushed gold-tone buckle. Designed to be worn on the hips with jeans or cinched at the waist.",
+      "images": [
+        "https://images.unsplash.com/photo-1624222247344-550fb8ecf73d?w=600&auto=format&fit=crop&q=80",
+        "https://images.unsplash.com/photo-1524498250077-3a819b566db0?w=600&auto=format&fit=crop&q=80"
+      ],
+      "stock": 35
+    },
+    {
+      "id": "21",
+      "title": "Ribbed Knit Halter Top",
+      "price": 29,
+      "discountPrice": null,
+      "category": "Tops",
+      "brand": "Bershka",
+      "rating": 4.2,
+      "sizes": ["XS", "S", "M", "L"],
+      "colors": ["Sage", "Off-White", "Black"],
+      "description": "Ribbed-knit top featuring a cross-over halter neck and low open back. Slim fit silhouette that tucks perfectly into skirts and jeans.",
+      "images": [
+        "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=600&auto=format&fit=crop&q=80",
+        "https://images.unsplash.com/photo-1509631179647-0177331693ae?w=600&auto=format&fit=crop&q=80"
+      ],
+      "stock": 28
+    },
+    {
+      "id": "22",
+      "title": "Oversized Cotton Linen Shirt",
+      "price": 49,
+      "discountPrice": 39,
+      "category": "Tops",
+      "brand": "H&M",
+      "rating": 4.5,
+      "sizes": ["XS", "S", "M", "L", "XL"],
+      "colors": ["Sky Blue", "White", "Striped Beige"],
+      "description": "Relaxed linen-cotton blend button-up shirt. Featuring a pointed collar, single breast pocket, and curved longer hemline. Airy and comfortable.",
+      "images": [
+        "https://images.unsplash.com/photo-1603252109303-2751441dd157?w=600&auto=format&fit=crop&q=80",
+        "https://images.unsplash.com/photo-1591348278863-a8fb3887e2ac?w=600&auto=format&fit=crop&q=80"
+      ],
+      "stock": 25
+    },
+    {
+      "id": "23",
+      "title": "Gold-Plated Hoop Earrings",
+      "price": 29,
+      "discountPrice": 19,
+      "category": "Accessories",
+      "brand": "Zara",
+      "rating": 4.7,
+      "sizes": ["One Size"],
+      "colors": ["Gold"],
+      "description": "Thick medium-sized hoop earrings plated in 18k gold. Hypoallergenic design with easy latch-back closures. Adds polish to any minimal outfit.",
+      "images": [
+        "https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?w=600&auto=format&fit=crop&q=80",
+        "https://images.unsplash.com/photo-1630019852942-f89202989a59?w=600&auto=format&fit=crop&q=80"
+      ],
+      "stock": 45
+    },
+    {
+      "id": "24",
+      "title": "Cozy Cable Knit Sweater",
+      "price": 89,
+      "discountPrice": 69,
+      "category": "Knitwear",
+      "brand": "Zara",
+      "rating": 4.6,
+      "sizes": ["S", "M", "L"],
+      "colors": ["Ecru", "Caramel"],
+      "description": "Heavyweight cable knit sweater with a ribbed mock collar and drop-shoulder long sleeves. Perfect vintage texture for winter styling.",
+      "images": [
+        "https://images.unsplash.com/photo-1620799140408-edc6dcb6d633?w=600&auto=format&fit=crop&q=80",
+        "https://images.unsplash.com/photo-1614975058789-41316d0e2e9c?w=600&auto=format&fit=crop&q=80"
+      ],
+      "stock": 11
+    },
+    {
+      "id": "25",
+      "title": "Crinkled Satin Slip Skirt",
+      "price": 59,
+      "discountPrice": null,
+      "category": "Dresses",
+      "brand": "Mango",
+      "rating": 4.4,
+      "sizes": ["S", "M", "L"],
+      "colors": ["Champagne", "Noir"],
+      "description": "Midi slip skirt cut on the bias in crinkled-effect satin. Elasticated concealed waistband. Fluid drape pairs beautifully with sweaters.",
+      "images": [
+        "https://images.unsplash.com/photo-1583391733956-3750e0ff4e8b?w=600&auto=format&fit=crop&q=80",
+        "https://images.unsplash.com/photo-1572804013309-59a88b7e92f1?w=600&auto=format&fit=crop&q=80"
+      ],
+      "stock": 16
+    },
+    {
+      "id": "26",
+      "title": "Chunky Soft Wool Scarf",
+      "price": 49,
+      "discountPrice": 39,
+      "category": "Accessories",
+      "brand": "Massimo Dutti",
+      "rating": 4.8,
+      "sizes": ["One Size"],
+      "colors": ["Oatmeal", "Grey", "Forest green"],
+      "description": "Wide, long scarf in soft wool blend with fringed ends. Keeps you exceptionally warm while serving as a chic cold-weather accessory.",
+      "images": [
+        "https://images.unsplash.com/photo-1520903928273-0f44b2a2eed5?w=600&auto=format&fit=crop&q=80",
+        "https://images.unsplash.com/photo-1601924994987-69e26d50dc26?w=600&auto=format&fit=crop&q=80"
+      ],
+      "stock": 30
+    },
+    {
+      "id": "27",
+      "title": "Wide Brim Straw Hat",
+      "price": 39,
+      "discountPrice": null,
+      "category": "Accessories",
+      "brand": "Pull&Bear",
+      "rating": 4.3,
+      "sizes": ["One Size"],
+      "colors": ["Natural Straw"],
+      "description": "Woven hat made of natural straw featuring an adjustable chin tie strap. Ideal for summer beach getaways and sun protection.",
+      "images": [
+        "https://images.unsplash.com/photo-1575424909138-46b05e5919ec?w=600&auto=format&fit=crop&q=80",
+        "https://images.unsplash.com/photo-1533827432537-70133748f5c8?w=600&auto=format&fit=crop&q=80"
+      ],
+      "stock": 15
+    },
+    {
+      "id": "28",
+      "title": "Nylon Travel Backpack",
+      "price": 89,
+      "discountPrice": 69,
+      "category": "Bags",
+      "brand": "Bershka",
+      "rating": 4.5,
+      "sizes": ["One Size"],
+      "colors": ["Olive Drab", "Sleek Black"],
+      "description": "Durable water-repellent nylon backpack with drawcord flap closure, padded laptop compartment, and multiple quick-access zip pockets.",
+      "images": [
+        "https://images.unsplash.com/photo-1584917865442-de89df76afd3?w=600&auto=format&fit=crop&q=80",
+        "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=600&auto=format&fit=crop&q=80"
+      ],
+      "stock": 20
+    },
+    {
+      "id": "29",
+      "title": "Pleated Linen Shorts",
+      "price": 49,
+      "discountPrice": null,
+      "category": "Trousers",
+      "brand": "Zara",
+      "rating": 4.4,
+      "sizes": ["S", "M", "L"],
+      "colors": ["Flax", "Black"],
+      "description": "High-waist shorts woven in a light linen-cotton blend. Front pleats, belt loops, slanted side pockets, and a button-flap back pocket.",
+      "images": [
+        "https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?w=600&auto=format&fit=crop&q=80",
+        "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=600&auto=format&fit=crop&q=80"
+      ],
+      "stock": 18
+    },
+    {
+      "id": "30",
+      "title": "Pointed Leather Mules",
+      "price": 99,
+      "discountPrice": 79,
+      "category": "Footwear",
+      "brand": "Massimo Dutti",
+      "rating": 4.7,
+      "sizes": ["36", "37", "38", "39", "40"],
+      "colors": ["Tan", "Black"],
+      "description": "Flat leather mules with a sharp pointed-toe silhouette, padded leather footbed, and a low stacked heel. Chic simplicity for effortless style.",
+      "images": [
+        "https://images.unsplash.com/photo-1543163521-1bf539c55dd2?w=600&auto=format&fit=crop&q=80",
+        "https://images.unsplash.com/photo-1533867617858-e7b97e060509?w=600&auto=format&fit=crop&q=80"
+      ],
+      "stock": 10
+    }
+  ],
+  "users": [
+    {
+      "id": "1",
+      "email": "admin@dressger.com",
+      "password": "adminpassword",
+      "name": "Admin User",
+      "role": "admin"
+    },
+    {
+      "id": "2",
+      "email": "customer@dressger.com",
+      "password": "customerpassword",
+      "name": "Jane Doe",
+      "role": "customer"
+    }
+  ],
+  "orders": [],
+  "wishlists": []
+}
